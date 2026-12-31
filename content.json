@@ -1583,8 +1583,8 @@
  },
  "resume": {
   "title": "Résumé",
-  "image": "media/resume-v3.jpg",
-  "pdf": "media/resume-v3.pdf"
+  "image": "media/resume-v4.jpg",
+  "pdf": "media/resume-v4.pdf"
  },
  "smw": {
   "model": "smw-vtol-model.txt",
