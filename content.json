@@ -216,17 +216,17 @@
      "Oscilloscope",
      "Digital multimeter"
     ],
-    "intro": "Hands-on mechanical engineering internship focused on building and automating test fixtures for in-house products. I also test in-house products to ensure they meet the required specifications before shipping them to customers.",
+    "intro": "Hands-on mechanical engineering internship focused on building and automating test fixtures for in-house products. I also tested in-house products to ensure they met the required specifications before shipping to customers.",
     "sections": [
      {
       "heading": "Automated Test Station",
-      "text": "Converting the manual testing setup for a mass-produced in-house product to an automated setup to increase efficiency & ship more products faster, increasing company profits.\nHolds each unit under test at temperature with a thermoelectric cooler (TEC) driven by an Arduino Nano.\nAutomated communication with an oscilloscope & digital multimeter to measure current, voltage & other parameters using custom software I built in Python.",
-      "kicker": "Current project"
+      "text": "Converted the manual testing setup for a mass-produced in-house product to an automated setup to increase efficiency & ship more products faster, increasing company profits.\nHeld each unit under test at temperature with a thermoelectric cooler (TEC) driven by an Arduino Nano.\nAutomated communication with an oscilloscope & digital multimeter to measure current, voltage & other parameters using custom software I built in Python.",
+      "kicker": "Final project"
      },
      {
       "heading": "Motorized XYZ Test Stage",
       "text": "Developed a [[Python GUI|figInGui]] to control a GRBL-driven [[XYZ motorized stage|figInXy]] with microstep drivers\n  Jog increments of 0.5, 1, 10 & 50 [mm] along each axis, with a one-click homing routine\n  Each button press is sent to the controller as a G-code command\nIntegrated a [[joystick|figInJoy]] for real-time manual positioning of the stage\n  Control box houses the joystick & an [[emergency stop|figInEstop]] for safe operation\nHand-soldered the stage's [[control board|figInBoard]] & wired the [[control enclosure|figInBox]]\n  Two Arduino Nanos, a relay & a voltage regulator on perfboard, with [[point-to-point wiring|figInBoardBack]] on the back\n  Enclosure houses the power supply & stepper drivers\nTuned GRBL motion parameters (steps/mm, max rate & acceleration) for each axis",
-      "kicker": "Previous project",
+      "kicker": "Earlier project",
       "media": {
        "flow": [
         {
@@ -343,8 +343,7 @@
      },
      {
       "heading": "Fixtures & Lab Hardware",
-      "text": "Design & assemble test fixtures using SolidWorks & 3D printing\nAssemble, wire, solder & troubleshoot electromechanical systems & laboratory hardware\nConduct performance tests on in-house products\nOperate machine shop equipment, including a mill, lathe, band saw, chop saw & drill press",
-      "kicker": "Ongoing"
+      "text": "Designed & assembled test fixtures using SolidWorks & 3D printing\nAssembled, wired, soldered & troubleshot electromechanical systems & laboratory hardware\nConducted performance tests on in-house products\nOperated machine shop equipment, including a mill, lathe, band saw, chop saw & drill press"
      }
     ]
    }
@@ -1583,8 +1582,8 @@
  },
  "resume": {
   "title": "Résumé",
-  "image": "media/resume-v4.jpg",
-  "pdf": "media/resume-v4.pdf"
+  "image": "media/resume-v5.jpg",
+  "pdf": "media/resume-v5.pdf"
  },
  "smw": {
   "model": "smw-vtol-model.txt",
